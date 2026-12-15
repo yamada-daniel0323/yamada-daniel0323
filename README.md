@@ -3,11 +3,11 @@
 その開発は、事業の成果につながっていますか。
 スタートアップ3社で磨いた事業視点で、「つくる」の手前から一緒に考えます。
 
-🌐 ポートフォリオ：https://portfolio-nqrz.vercel.app
+ポートフォリオ：https://portfolio-nqrz.vercel.app
 
 ---
 
-### 🤖 AI エージェント・AI 活用
+### AI エージェント・AI 活用
 
 | リポジトリ | 内容 |
 |---|---|
@@ -18,7 +18,7 @@
 | [matching-app-reply-assist](https://github.com/yamada-daniel0323/matching-app-reply-assist) | 会話の流れに合わせた返信案を作る（プロンプトの設計と RAG） |
 | [retouch-ai-image](https://github.com/yamada-daniel0323/retouch-ai-image) / [finance-home](https://github.com/yamada-daniel0323/finance-home) | Gemini による画像加工 / 家計簿の分析 |
 
-### 📱 Web・モバイルアプリ
+### Web・モバイルアプリ
 
 | リポジトリ | 内容 |
 |---|---|
@@ -28,7 +28,7 @@
 | [ios-sns-feature-additions](https://github.com/yamada-daniel0323/ios-sns-feature-additions) | 運用中の iOS SNS アプリへの機能追加（SwiftUI + AWS） |
 | [dopamine-blocker](https://github.com/yamada-daniel0323/dopamine-blocker) | 誘惑を断って集中時間を作るアプリ |
 
-### ⚙️ 自動化・データ収集
+### 自動化・データ収集
 
 | リポジトリ | 内容 |
 |---|---|
@@ -40,7 +40,7 @@
 
 ---
 
-### 🛠 技術スタック
+### 技術スタック
 
 **フロントエンド**：React / Next.js / TypeScript / Vue.js / Tailwind CSS
 **バックエンド**：Node.js / Express / Python / PHP
